@@ -1,1 +1,17 @@
 
+{
+  "name": "irmandade-dos-baixos",
+  "version": "1.0.0",
+  "description": "Sistema de venda de ingressos da Irmandade dos Baixos",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mercadopago": "^2.2.3",
+    "pg": "^8.13.1",
+    "qrcode": "^1.5.4"
+  }
+}
+
